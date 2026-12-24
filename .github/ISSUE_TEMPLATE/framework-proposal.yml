@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        提案會登錄後每月集中評審。規則調整需先累積足夠樣本，並在 Shadow Mode 平行記分至少 4 週才可能升級。
+        提案會登錄後每月集中評審。規則調整需先累積足夠樣本，並在 Shadow Mode 平行記分（涉及夏普值或權重調整時至少 26 週並附信賴區間；前 4 週只作除錯與穩定度檢查）才可能升級。
         請勿貼上授權資料內容、個人持股或個人資料。
   - type: dropdown
     id: target

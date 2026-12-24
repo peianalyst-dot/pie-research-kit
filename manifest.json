@@ -1,25 +1,25 @@
 {
   "kit_name": "PIE Research Kit",
-  "version": "1.0.0",
-  "released_at": "2026-12-24",
+  "version": "1.0.1",
+  "released_at": "2026-12-25",
   "repo_base_url": "https://raw.githubusercontent.com/peianalyst-dot/pie-research-kit/main",
-  "changelog_summary": "v1.0.0 首次公開版：四個角色 Skill 模板、三份方法論框架，並加入零依賴 OTA 更新工具。",
+  "changelog_summary": "v1.0.1：統一 HY／IG OAS 信用利差兩段式水位；補上市場 Beta 與個股 Beta 的名稱區分及程式、LLM、人的分工；績效評測改用發布當日成分股快照、發布後下一交易日收盤、含息基準、分層固定等權籃子，並加入風險事件精確率／召回率、只看 VIX 基準線、中長期追蹤與樣本數校準。",
   "files": {
     "kit/CHANGELOG.md": {
-      "sha256": "3fe1c6a281d639242a40094e2d1a8edf694759988361a5281045961c0344796f",
-      "bytes": 1940
+      "sha256": "8052b3db658039c0f622e61838452b589f032d7f12110b6addbdce8b51921228",
+      "bytes": 4689
     },
     "kit/frameworks/ai-chain-9-layers.md": {
-      "sha256": "eb90ddb65ec6df43f799871c6a4aa57453209e72cc2680d64fcbb1342fd85747",
-      "bytes": 9463
+      "sha256": "1e4b8a3bcf5030428d9e89360a995b10644fc8be4783804c8b672517c71dcb95",
+      "bytes": 11001
     },
     "kit/frameworks/beta-risk-gauge-v2.md": {
-      "sha256": "a7e6318e232c45256f038c15de2d3aabe35c6e2280a35edf7884d1aee48ad7f1",
-      "bytes": 3516
+      "sha256": "a56d5605cc1f289804d64d9f851ef1d66bfaae652b5dd5d202001c7a722f8585",
+      "bytes": 4071
     },
     "kit/frameworks/performance-scorecard-v1.md": {
-      "sha256": "c8542caf8a873a640e28853bcddb0ac0a2bbdb019a620c76f27abc819b63618f",
-      "bytes": 5507
+      "sha256": "9790e4302b4a9b148e78b0ce1b5e9fd63718261d6d7f8c69371f0fbc03878d7e",
+      "bytes": 11055
     },
     "kit/frameworks/stock-8d-and-adversarial-stance.md": {
       "sha256": "f2246d9cd7075cb806b9e66e80ac328c2ea7c321de0759b25afc4f6feac66dca",
