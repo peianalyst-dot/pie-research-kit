@@ -1,0 +1,45 @@
+{
+  "kit_name": "PIE Research Kit",
+  "version": "1.0.0",
+  "released_at": "2026-12-24",
+  "repo_base_url": "https://raw.githubusercontent.com/peianalyst-dot/pie-research-kit/main",
+  "changelog_summary": "v1.0.0 首次公開版：四個角色 Skill 模板、三份方法論框架，並加入零依賴 OTA 更新工具。",
+  "files": {
+    "kit/CHANGELOG.md": {
+      "sha256": "3fe1c6a281d639242a40094e2d1a8edf694759988361a5281045961c0344796f",
+      "bytes": 1940
+    },
+    "kit/frameworks/ai-chain-9-layers.md": {
+      "sha256": "eb90ddb65ec6df43f799871c6a4aa57453209e72cc2680d64fcbb1342fd85747",
+      "bytes": 9463
+    },
+    "kit/frameworks/beta-risk-gauge-v2.md": {
+      "sha256": "a7e6318e232c45256f038c15de2d3aabe35c6e2280a35edf7884d1aee48ad7f1",
+      "bytes": 3516
+    },
+    "kit/frameworks/performance-scorecard-v1.md": {
+      "sha256": "c8542caf8a873a640e28853bcddb0ac0a2bbdb019a620c76f27abc819b63618f",
+      "bytes": 5507
+    },
+    "kit/frameworks/stock-8d-and-adversarial-stance.md": {
+      "sha256": "f2246d9cd7075cb806b9e66e80ac328c2ea7c321de0759b25afc4f6feac66dca",
+      "bytes": 8503
+    },
+    "kit/roles/01-data-backbone.md": {
+      "sha256": "c2b7a49a19d5a4c463974d305a432509f084974856cd74c5b64177b0d769dba7",
+      "bytes": 3000
+    },
+    "kit/roles/02-macro-and-chain-analyst.md": {
+      "sha256": "cd14084fb967a394c5f939ecef04c8b8f93a0e6e8a97e0b234f7d92149750352",
+      "bytes": 3241
+    },
+    "kit/roles/03-sp500-quant-scanner.md": {
+      "sha256": "f46e960f84cb09e2fdc673c4004832e398be4d19e258e1d3a3429da79fcf7cd0",
+      "bytes": 3543
+    },
+    "kit/roles/04-ai-council-and-reality-check.md": {
+      "sha256": "40705470452b19d1bd89763780fcdcbc82944f7b9d04099376fa389f9041662f",
+      "bytes": 4462
+    }
+  }
+}

@@ -1,0 +1,50 @@
+name: P2 產業或個股研究許願
+description: 希望後續深入分析的產業、主題或個股（依投票數排序，安排進月報深度研究）
+title: "[P2 許願] "
+labels: ["P2", "request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        可以用 👍 幫其他許願投票。研究內容以公開資料的方法論分析為主，不提供個人化投資建議。
+        請勿貼上個人持股或個人資料。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 許願類型
+      options:
+        - 產業或主題
+        - 個股
+        - AI 產業鏈某一層
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: 產業、主題或個股代號
+    validations:
+      required: true
+  - type: dropdown
+    id: market
+    attributes:
+      label: 市場
+      options:
+        - 美股
+        - 台股
+        - 跨市場
+        - 不適用
+  - type: textarea
+    id: reason
+    attributes:
+      label: 想了解的問題
+      description: 例如想檢驗哪個假設、想比較哪些同業
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 本 Issue 未包含個人持股或個人資料
+          required: true

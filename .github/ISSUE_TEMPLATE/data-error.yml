@@ -1,0 +1,56 @@
+name: P0 數據或事實勘誤
+description: 回報數據、事實、公式、連結錯誤，或疑似授權資料／個資外洩（目標 24 小時內處理）
+title: "[P0 勘誤] "
+labels: ["P0", "errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝協助勘誤。請勿在 Issue 中貼上任何授權資料內容、個人持股或個人資料。
+        若是疑似授權資料或個資外洩，請只描述位置，不要貼出內容。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 問題類型
+      options:
+        - 數據錯誤
+        - 事實錯誤
+        - 公式或計算錯誤
+        - 連結失效
+        - 疑似授權資料或個資外洩
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 出現位置
+      description: 文章標題與日期，或套件檔案路徑與版本號
+      placeholder: 例如 kit/frameworks/beta-risk-gauge-v2.md（v1.0.0）
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 目前的內容
+      description: 請引用有問題的原文或數值
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 正確的內容
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 公開資料來源
+      description: 請提供可公開查證的來源連結
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 本 Issue 未包含授權資料、個人持股或個人資料
+          required: true

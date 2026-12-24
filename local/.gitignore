@@ -1,0 +1,6 @@
+# local/ 是讀者自訂區：個人設定與產出不納入版本控制
+overrides.json
+outputs/
+reports/
+*.local.*
+*.local.md

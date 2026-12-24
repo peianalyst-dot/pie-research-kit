@@ -1,0 +1,22 @@
+{
+  "_說明": "範例檔。請複製成 local/overrides.json 再修改；OTA 更新不會覆蓋 local/。",
+  "watchlist": [
+    "<範例代號 A>",
+    "<範例代號 B>"
+  ],
+  "dimension_weights": {
+    "_說明": "8 維度深度分析的自訂權重（%），8 項合計須為 100。下方為框架中的均衡基準，可自行調整。對應規則見 kit/frameworks/stock-8d-and-adversarial-stance.md。",
+    "團隊與治理": 10,
+    "技術與研發護城河": 15,
+    "產品與商業化": 15,
+    "客戶結構與通路控制力": 10,
+    "財力與長期資本戰": 15,
+    "政策監管與地緣風險": 10,
+    "AI 大模型": 15,
+    "中國競爭": 10
+  },
+  "report_preferences": {
+    "language": "zh-TW",
+    "show_invalidation_conditions": true
+  }
+}

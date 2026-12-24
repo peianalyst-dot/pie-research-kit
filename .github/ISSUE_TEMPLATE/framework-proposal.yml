@@ -1,0 +1,55 @@
+name: P1 框架或指標優化提案
+description: 提出方法論、門檻、權重、指標或角色分工的改進建議（每月評審，通過後先進 Shadow Mode）
+title: "[P1 提案] "
+labels: ["P1", "proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提案會登錄後每月集中評審。規則調整需先累積足夠樣本，並在 Shadow Mode 平行記分至少 4 週才可能升級。
+        請勿貼上授權資料內容、個人持股或個人資料。
+  - type: dropdown
+    id: target
+    attributes:
+      label: 涉及範圍
+      options:
+        - Beta 風險儀表
+        - AI 產業鏈 9 層與指標
+        - 個股 8 維度與「料敵為深」
+        - 四大師會診與 Reality Check
+        - 績效評測 Scorecard
+        - 角色 Skill 模板
+        - OTA 更新工具
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 目前規則的問題或盲點
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建議的修改方式
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 公開數據或具體反例
+      description: 例如日期、公開資料來源、反例情境
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: 預期影響與可能副作用
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認
+      options:
+        - label: 本 Issue 未包含授權資料、個人持股或個人資料
+          required: true
