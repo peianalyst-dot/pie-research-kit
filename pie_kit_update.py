@@ -330,6 +330,11 @@ def cmd_update(args) -> int:
                 tmp.replace(dest)
             for rel in removed:
                 safe_managed_path(rel).unlink()
+            # 移除檔案後，清掉 kit/ 內留下的空資料夾（不影響 kit/ 本身）
+            if removed and KIT_DIR.is_dir():
+                for d in sorted((d for d in KIT_DIR.rglob("*") if d.is_dir()), reverse=True):
+                    if not any(d.iterdir()):
+                        d.rmdir()
             write_json_atomic(MANIFEST, remote)
             # 4) 最後再驗一次落地結果
             for rel, meta in remote["files"].items():

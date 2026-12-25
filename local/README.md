@@ -3,9 +3,9 @@
 這個資料夾屬於你。`pie_kit_update.py` 更新或還原時，只會覆寫 `kit/` 底下的檔案與根目錄的 `manifest.json`，**永遠不會讀寫、覆蓋或刪除 `local/` 裡的任何檔案**。
 
 ## 可以放什麼
-- `overrides.json`：你自己的觀察清單、8 維度權重自訂等設定。範本見 `overrides.example.json`，複製成 `overrides.json` 後再修改。
+- `overrides.json`：你自己的觀察清單、8 維度權重自訂、對 AI 威脅的看法（`ai_disruption_stance`，預設 `cliff`）等設定。範本見 `overrides.example.json`，複製成 `overrides.json` 後再修改。
 - 你自己的分析產出（報告、筆記、試算）。
-- 你自己改寫的 Skill 版本：建議從 `kit/roles/` 複製一份到 `local/` 再修改，不要直接改 `kit/`，否則下次 OTA 會被官方版本覆蓋（舊檔仍會留在 `.backup/`）。
+- 你自己改寫的 Skill 版本：建議從 `kit/` 複製一份到 `local/` 再修改，不要直接改 `kit/`，否則下次 OTA 會被官方版本覆蓋（舊檔仍會留在 `.backup/`）。
 
 ## 在 AI 工具中使用
 把角色 Skill 貼進 AI 工具時，可以一併附上 `local/overrides.json`，請 AI 以你的自訂設定覆蓋官方預設；若自訂設定與框架規則衝突，請 AI 明確指出。

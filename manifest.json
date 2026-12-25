@@ -1,45 +1,29 @@
 {
   "kit_name": "PIE Research Kit",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "released_at": "2026-12-25",
   "repo_base_url": "https://raw.githubusercontent.com/peianalyst-dot/pie-research-kit/main",
-  "changelog_summary": "v1.0.1：統一 HY／IG OAS 信用利差兩段式水位；補上市場 Beta 與個股 Beta 的名稱區分及程式、LLM、人的分工；績效評測改用發布當日成分股快照、發布後下一交易日收盤、含息基準、分層固定等權籃子，並加入風險事件精確率／召回率、只看 VIX 基準線、中長期追蹤與樣本數校準。",
+  "changelog_summary": "v1.1.0：公開版精簡為 4 份核心文件（快速上手與報告寫法、市場風險與 AI 產業鏈、個股分析、績效檢查與自我檢查），原 roles/ 與 frameworks/ 檔案於更新時移除。",
   "files": {
+    "kit/01-quickstart-and-style.md": {
+      "sha256": "1420cf8e74debe57366d121f2c3214226451e60901331a5d3ad837882bb8c02b",
+      "bytes": 2679
+    },
+    "kit/02-market-and-ai-chain.md": {
+      "sha256": "db2ca7051708249948931aff9022fcf5eda085500ef7823800dbffded52ca94b",
+      "bytes": 4296
+    },
+    "kit/03-stock-analysis.md": {
+      "sha256": "ddf5dadb9e23ec35c8df0cd4423706bf01209448f89dde55393f0d1969784f83",
+      "bytes": 4014
+    },
+    "kit/04-scorecard-and-check.md": {
+      "sha256": "20ccd2ac4a05521a0beb7e27a86913b432d2e219cd9598757289d488def4e764",
+      "bytes": 2307
+    },
     "kit/CHANGELOG.md": {
-      "sha256": "8052b3db658039c0f622e61838452b589f032d7f12110b6addbdce8b51921228",
-      "bytes": 4689
-    },
-    "kit/frameworks/ai-chain-9-layers.md": {
-      "sha256": "1e4b8a3bcf5030428d9e89360a995b10644fc8be4783804c8b672517c71dcb95",
-      "bytes": 11001
-    },
-    "kit/frameworks/beta-risk-gauge-v2.md": {
-      "sha256": "a56d5605cc1f289804d64d9f851ef1d66bfaae652b5dd5d202001c7a722f8585",
-      "bytes": 4071
-    },
-    "kit/frameworks/performance-scorecard-v1.md": {
-      "sha256": "9790e4302b4a9b148e78b0ce1b5e9fd63718261d6d7f8c69371f0fbc03878d7e",
-      "bytes": 11055
-    },
-    "kit/frameworks/stock-8d-and-adversarial-stance.md": {
-      "sha256": "f2246d9cd7075cb806b9e66e80ac328c2ea7c321de0759b25afc4f6feac66dca",
-      "bytes": 8503
-    },
-    "kit/roles/01-data-backbone.md": {
-      "sha256": "c2b7a49a19d5a4c463974d305a432509f084974856cd74c5b64177b0d769dba7",
-      "bytes": 3000
-    },
-    "kit/roles/02-macro-and-chain-analyst.md": {
-      "sha256": "cd14084fb967a394c5f939ecef04c8b8f93a0e6e8a97e0b234f7d92149750352",
-      "bytes": 3241
-    },
-    "kit/roles/03-sp500-quant-scanner.md": {
-      "sha256": "f46e960f84cb09e2fdc673c4004832e398be4d19e258e1d3a3429da79fcf7cd0",
-      "bytes": 3543
-    },
-    "kit/roles/04-ai-council-and-reality-check.md": {
-      "sha256": "40705470452b19d1bd89763780fcdcbc82944f7b9d04099376fa389f9041662f",
-      "bytes": 4462
+      "sha256": "09fafe8e888ebd7e59b61194d9c66e7531f356baf9f4c00436a192674e7e5f45",
+      "bytes": 6136
     }
   }
 }
