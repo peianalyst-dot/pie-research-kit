@@ -36,7 +36,7 @@
 |---|---|
 | `kit/01-quickstart-and-style.md` | 三步驟開始、四個角色、先講結論的報告順序、手機好讀規則、白話寫法 |
 | `kit/02-market-and-ai-chain.md` | 市場風險儀表、信用利差警戒水位、AI 產業鏈 9 層地圖、各層強弱比較 |
-| `kit/03-stock-analysis.md` | 8 維度評分、競爭定位四選一、料敵為深、AI 威脅檢查三問、估值原則 |
+| `kit/03-stock-analysis.md` | 8 維度評分、料敵為深、AI 威脅檢查三問、估值原則 |
 | `kit/04-scorecard-and-check.md` | 報酬計算方式、檢查期間、命中判定、發佈前 5 項自我檢查 |
 | `kit/CHANGELOG.md` | 版本紀錄 |
 

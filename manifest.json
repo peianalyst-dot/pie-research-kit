@@ -1,9 +1,9 @@
 {
   "kit_name": "PIE Research Kit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "released_at": "2026-12-25",
   "repo_base_url": "https://raw.githubusercontent.com/peianalyst-dot/pie-research-kit/main",
-  "changelog_summary": "v1.1.0：公開版精簡為 4 份核心文件（快速上手與報告寫法、市場風險與 AI 產業鏈、個股分析、績效檢查與自我檢查），原 roles/ 與 frameworks/ 檔案於更新時移除。",
+  "changelog_summary": "v1.1.1：移除個股分析中的競爭定位四選一段落，章節重新編號。",
   "files": {
     "kit/01-quickstart-and-style.md": {
       "sha256": "1420cf8e74debe57366d121f2c3214226451e60901331a5d3ad837882bb8c02b",
@@ -14,16 +14,16 @@
       "bytes": 4296
     },
     "kit/03-stock-analysis.md": {
-      "sha256": "ddf5dadb9e23ec35c8df0cd4423706bf01209448f89dde55393f0d1969784f83",
-      "bytes": 4014
+      "sha256": "63452d0caf28d19299a742b24d146032dcefef406a8e2f8742d3cd779609b242",
+      "bytes": 3504
     },
     "kit/04-scorecard-and-check.md": {
       "sha256": "20ccd2ac4a05521a0beb7e27a86913b432d2e219cd9598757289d488def4e764",
       "bytes": 2307
     },
     "kit/CHANGELOG.md": {
-      "sha256": "09fafe8e888ebd7e59b61194d9c66e7531f356baf9f4c00436a192674e7e5f45",
-      "bytes": 6136
+      "sha256": "8bf7339603ef918280a8fb58923d779714a9ddc934fce62fba711bf281a6e511",
+      "bytes": 6450
     }
   }
 }
